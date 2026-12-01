@@ -34,7 +34,7 @@ Common (trial-derived, dose-dependent): nausea, vomiting, diarrhoea, constipatio
 
 ## Product quality
 
-To be added from independent analytical studies. Compounded and ‘research’ supplies of semaglutide salts are reported to exist and are not interchangeable with approved products; this needs primary-source verification.
+Not yet entered — independent analytical studies will be added; vendor certificates of analysis are never used as evidence. Compounded and ‘research’ supplies of semaglutide salts are reported to exist and are not interchangeable with approved products; this needs primary-source verification.
 
 ## Handling and storage
 

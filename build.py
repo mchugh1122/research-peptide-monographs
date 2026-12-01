@@ -8,9 +8,11 @@ monographed peptide containing data.json, monograph.md and references.json.
 The template (template.html) carries all layout and behaviour; this script
 only injects the compiled data. No external dependencies.
 """
+import hashlib
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -110,7 +112,47 @@ def sections(md):
     return [{"t": p["t"], "h": render_blocks(p["b"])} for p in parts]
 
 
+def lint():
+    """Integrity and content checks. Fails the build with a clear message."""
+    def fail(msg):
+        print("LINT FAIL:", msg)
+        sys.exit(1)
+
+    # 1. pinned vendored assets (tamper detection)
+    manifest = ROOT / "assets" / "SHA256SUMS"
+    if not manifest.exists():
+        fail("assets/SHA256SUMS missing; regenerate with: sha256sum assets/*.js assets/*.wasm > assets/SHA256SUMS")
+    for line in manifest.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        h, _, name = line.partition("  ")
+        f = ROOT / name
+        if not f.exists():
+            fail(f"pinned asset missing: {name}")
+        if hashlib.sha256(f.read_bytes()).hexdigest() != h:
+            fail(f"asset hash mismatch (tampered or outdated): {name}")
+
+    # 2. per-monograph schema and reference checks
+    for dj in sorted((ROOT / "peptides").rglob("data.json")):
+        data = json.loads(dj.read_text(encoding="utf-8"))
+        for k in ("id", "name", "class", "status", "verified", "version"):
+            if k not in data:
+                fail(f"{dj}: missing required field '{k}'")
+        refs = dj.parent / "references.json"
+        if refs.exists():
+            for i, r in enumerate(json.loads(refs.read_text(encoding="utf-8"))):
+                if not (r.get("doi") or r.get("url")):
+                    fail(f"{refs}: entry {i} has neither doi nor url")
+        md = dj.parent / "monograph.md"
+        text = md.read_text(encoding="utf-8")
+        for bad in ("To be added", "Not yet populated", "Skeleton draft"):
+            if bad in text:
+                fail(f"{md}: placeholder '{bad}' present")
+
+
 def main():
+    lint()
     reg = json.loads((ROOT / "peptides" / "_index.json").read_text(encoding="utf-8"))
     monos = {}
     for dj in sorted((ROOT / "peptides").rglob("data.json")):

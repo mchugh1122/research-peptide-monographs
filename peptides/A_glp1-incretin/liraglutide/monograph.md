@@ -33,7 +33,7 @@ Common: nausea, vomiting, diarrhoea, constipation; injection-site reactions; inc
 
 ## Product quality
 
-To be added from independent analytical studies. Compounded supply exists; quality is the responsibility of the compounding facility and is not equivalent to approved product.
+Not yet entered — independent analytical studies will be added; vendor certificates of analysis are never used as evidence. Compounded supply exists; quality is the responsibility of the compounding facility and is not equivalent to approved product.
 
 ## Handling and storage
 

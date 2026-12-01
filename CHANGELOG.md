@@ -1,5 +1,11 @@
 # Changelog
 
+## 1 December 2026
+
+- **Build-time integrity checks:** build.py now fails on missing required data.json fields, reference entries without a DOI/URL, remaining content placeholders, and on sha256 mismatches for the pinned vendored assets (assets/SHA256SUMS) — tamper detection for the third-party JS/WASM.
+- **Favicon and social preview meta** added (OpenGraph title/description, description meta).
+- **Citation export:** every monograph has a Cite button producing a plain citation and a RIS record (with copy-to-clipboard).
+
 ## 28 November 2026
 
 - **Print stylesheet** added: monographs print as clean black-on-white sheets (nav, buttons and search hidden; boxes and tables bordered; page-break handling); a Print button on each monograph.

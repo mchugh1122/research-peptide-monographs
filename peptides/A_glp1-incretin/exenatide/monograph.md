@@ -33,7 +33,7 @@ Common: nausea (dose-limiting), vomiting, diarrhoea; injection-site nodules with
 
 ## Product quality
 
-To be added from independent analytical studies. Approved products only; no assessment of ‘research’ supply yet entered.
+Not yet entered — independent analytical studies will be added; vendor certificates of analysis are never used as evidence. Approved products only; no assessment of ‘research’ supply yet entered.
 
 ## Handling and storage
 

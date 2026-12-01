@@ -33,7 +33,7 @@ Common: nausea, diarrhoea, vomiting, constipation, decreased appetite; mostly mi
 
 ## Product quality
 
-To be added from independent analytical studies. Unapproved ‘research’ supply is sold; quality unknown and not interchangeable with approved product.
+Not yet entered — independent analytical studies will be added; vendor certificates of analysis are never used as evidence. Unapproved ‘research’ supply is sold; quality unknown and not interchangeable with approved product.
 
 ## Handling and storage
 
