@@ -1,0 +1,13 @@
+{
+ "id": "vtp-1000",
+ "name": "VTP-1000",
+ "aliases": [],
+ "class": "F",
+ "status": "I",
+ "status_note": "Investigational antigen-specific immunotherapy for celiac disease (SNAP-TI nanoparticles co-delivering undisclosed gluten-derived peptide antigens with rapamycin). Phase 1 only; no approvals anywhere. Not a single peptide and not sold as a research chemical.",
+ "verified": "2026-12-11",
+ "next_review": null,
+ "reviewer": null,
+ "version": "0.1 draft",
+ "structure_note": "Formulation product, not a defined peptide: SNAP-TI nanoparticles co-delivering undisclosed gluten-derived peptide antigens (wheat, barley, rye) with rapamycin. No sequence is recorded and structure views do not apply."
+}

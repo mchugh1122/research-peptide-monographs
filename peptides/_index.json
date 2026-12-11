@@ -222,6 +222,12 @@
   "note": ""
  },
  {
+  "name": "VTP-1000",
+  "class": "F",
+  "status": "I",
+  "note": "Nanoparticle antigen-specific immunotherapy (Phase 1); not a single peptide"
+ },
+ {
   "name": "LL-37",
   "class": "G",
   "status": "U",

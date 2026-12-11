@@ -1,5 +1,9 @@
 # Changelog
 
+## 11 December 2026
+
+- **New monograph (Tier 0 waiver):** VTP-1000 (Phase 1 antigen-specific immunotherapy for celiac disease) added to the registry under class F with preliminary AVALON results recorded from the company 8-K exhibit under an explicit limited-evidence waiver; recorded only, never used as evidence. Standards page now codifies Tier 0 recording of company press releases.
+
 ## 1 December 2026
 
 - **Build-time integrity checks:** build.py now fails on missing required data.json fields, reference entries without a DOI/URL, remaining content placeholders, and on sha256 mismatches for the pinned vendored assets (assets/SHA256SUMS) — tamper detection for the third-party JS/WASM.
